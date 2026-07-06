@@ -6,7 +6,7 @@ import { Team } from '../models/team.model';
   providedIn: 'root',
 })
 export class TeamService {
-  private host = "http://localhost:3000";
+  private host = "http://localhost:5000";
 
   constructor(private http: HttpClient) {}
 

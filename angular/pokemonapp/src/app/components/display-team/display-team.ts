@@ -30,14 +30,6 @@ export class DisplayTeam implements OnInit {
         this.team = team;
         this.cdr.detectChanges(); // Manually trigger change detection after async data is loaded
       });
-
-    // this.route.queryParams.subscribe(params => {
-    //   this.teamService.getTeamById(this.teamId, (team: Team) => {
-    //     // console.log("callback firing with team:", team); // TESTING LOG
-    //     this.team = team;
-    //     this.cdr.detectChanges(); // Manually trigger change detection after async data is loaded
-    //   });
-    // });
   }
 
   deleteTeam() {

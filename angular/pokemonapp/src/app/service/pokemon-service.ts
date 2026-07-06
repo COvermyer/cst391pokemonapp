@@ -7,7 +7,7 @@ import { Pokemon } from '../models/pokemon.model';
 })
 export class PokemonService {
 
-  private host = "http://localhost:3000";
+  private host = "http://localhost:5000";
   constructor(private http: HttpClient) {}
 
   // -=-=-=-=-=-=-=-=-=- TASK LIST -=-=-=-=-=-=-=-=-=-
